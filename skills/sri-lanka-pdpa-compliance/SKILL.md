@@ -26,7 +26,7 @@ Attach one of these labels to every requirement you state in an audit, a plan or
 
 Commencement dates have moved before: the March 2025 date was withdrawn four days before it arrived. At the start of an audit, legal page, or breach job, and whenever this snapshot is over 30 days old, open:
 
-- https://www.dpa.gov.lk/Background (which Parts are in force)
+- https://www.dpa.gov.lk/background (which Parts are in force)
 - https://www.dpa.gov.lk/guidelines (new rules, directives, gazettes)
 
 If something changed, follow the new position, tell the user what changed, and offer to update this skill (`references/law-status.md` has the steps). If the pages cannot be reached, say which date your information is from. In a live breach, contain first and check in parallel.

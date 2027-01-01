@@ -44,7 +44,7 @@ Penalties (Part VII) have not started. That is not a free pass: the Authority's 
 
 ## Primary sources
 - Act No. 9 of 2022: https://www.dpa.gov.lk/acts/Data%20Protection%20Act%20SL%20-%20English%20(2).pdf
-- Amendment No. 22 of 2025: https://dpa.gov.lk/acts/22-2025_E_251104_201549.pdf
+- Amendment No. 22 of 2025: https://www.dpa.gov.lk/acts/22-2025_E_251104_201549%20(1).pdf
 - Gazette 2498/16: https://www.dpa.gov.lk/Gazet/2498-16_E.pdf
 - Directives No. 1 of 2026: https://www.dpa.gov.lk/media/Personal%20Data%20Protection%20(Instruments%20for%20Cross-Border%20Data%20Flows)%20Directives%20No.%201%20of%202026.pdf
 - Circular 01/2026 (public sector): https://www.dpa.gov.lk/media/DPA_Circular_012026_E.pdf

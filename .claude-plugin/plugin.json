@@ -1,6 +1,6 @@
 {
   "name": "sri-lanka-pdpa-compliance",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Audit, fix, build and maintain systems under Sri Lanka's Personal Data Protection Act (PDPA No. 9 of 2022), and respond to data breaches.",
   "author": { "name": "Kavindu Manahara", "url": "https://github.com/kavindu-mane" },
   "homepage": "https://github.com/kavindu-mane/sri-lanka-pdpa-compliance",

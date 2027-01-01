@@ -4,6 +4,12 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [1.0.2] - 2027-01-02
+
+### Fixed
+
+- Two dead links to the Data Protection Authority: the page showing which Parts are in force, and the 2025 amendment.
+
 ## [1.0.1] - 2027-01-01
 
 ### Security
@@ -25,6 +31,7 @@ Law position checked on 1 January 2027.
 - Read-only code scanner.
 - Claude Code plugin packaging, and install steps for other AI coding tools.
 
-[Unreleased]: https://github.com/kavindu-mane/sri-lanka-pdpa-compliance/compare/sri-lanka-pdpa-compliance--v1.0.1...HEAD
+[Unreleased]: https://github.com/kavindu-mane/sri-lanka-pdpa-compliance/compare/sri-lanka-pdpa-compliance--v1.0.2...HEAD
+[1.0.2]: https://github.com/kavindu-mane/sri-lanka-pdpa-compliance/releases/tag/sri-lanka-pdpa-compliance--v1.0.2
 [1.0.1]: https://github.com/kavindu-mane/sri-lanka-pdpa-compliance/releases/tag/sri-lanka-pdpa-compliance--v1.0.1
 [1.0.0]: https://github.com/kavindu-mane/sri-lanka-pdpa-compliance/releases/tag/sri-lanka-pdpa-compliance--v1.0.0

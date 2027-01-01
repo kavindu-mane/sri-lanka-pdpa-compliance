@@ -2,7 +2,7 @@
 
 An agent skill for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other AI coding tools. It covers Sri Lanka's Personal Data Protection Act (PDPA), No. 9 of 2022, as amended by No. 22 of 2025. It helps your AI tool audit websites, apps and businesses, fix gaps, build compatible systems, write privacy notices and handle data breaches.
 
-> **Not legal advice.** This is a working guide, and the law snapshot was checked on **1 January 2027**. The Act is only partly in force, so check the [Data Protection Authority](https://www.dpa.gov.lk/Background) for the current position and consult a Sri Lankan attorney on important decisions. This project is not affiliated with the Authority.
+> **Not legal advice.** This is a working guide, and the law snapshot was checked on **1 January 2027**. The Act is only partly in force, so check the [Data Protection Authority](https://www.dpa.gov.lk/background) for the current position and consult a Sri Lankan attorney on important decisions. This project is not affiliated with the Authority.
 
 ## Install
 
