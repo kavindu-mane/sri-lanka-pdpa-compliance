@@ -4,5 +4,6 @@
   "author": { "name": "Kavindu Manahara", "url": "https://github.com/kavindu-mane" },
   "homepage": "https://github.com/kavindu-mane/sri-lanka-pdpa-compliance",
   "repository": "https://github.com/kavindu-mane/sri-lanka-pdpa-compliance",
+  "license": "MIT",
   "keywords": ["pdpa", "sri-lanka", "privacy", "data-protection", "compliance"]
 }

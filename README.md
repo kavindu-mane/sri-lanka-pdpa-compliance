@@ -1,6 +1,6 @@
 # Sri Lanka PDPA compliance
 
-A Claude Code plugin for working with Sri Lanka's Personal Data Protection Act (PDPA), No. 9 of 2022, as amended by No. 22 of 2025. It helps Claude audit websites, apps and businesses, fix gaps, build compatible systems, write privacy notices and handle data breaches.
+An agent skill for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other AI coding tools. It covers Sri Lanka's Personal Data Protection Act (PDPA), No. 9 of 2022, as amended by No. 22 of 2025. It helps your AI tool audit websites, apps and businesses, fix gaps, build compatible systems, write privacy notices and handle data breaches.
 
 > **Not legal advice.** This is a working guide, and the law snapshot was checked on **1 January 2027**. The Act is only partly in force, so check the [Data Protection Authority](https://www.dpa.gov.lk/Background) for the current position and consult a Sri Lankan attorney on important decisions. This project is not affiliated with the Authority.
 
@@ -23,17 +23,37 @@ claude plugin marketplace add kavindu-mane/sri-lanka-pdpa-compliance
 claude plugin install sri-lanka-pdpa-compliance@kavindu-mane
 ```
 
-### As a plain skill, without the plugin
+### Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode, Windsurf and others
+
+The skill uses the open [Agent Skills](https://agentskills.io) format, so the same files work in other coding tools. With Node.js installed, run this and choose your tools when asked:
+
+```bash
+npx skills add kavindu-mane/sri-lanka-pdpa-compliance
+```
+
+This installs into the current project. Add `-g` to install for all your projects, or `-a` to name the tools:
+
+```bash
+npx skills add kavindu-mane/sri-lanka-pdpa-compliance -g -a codex cursor gemini-cli
+```
+
+See the [full list of supported tools](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
+
+### Manual install
+
+Copy the skill folder to where your tool looks for skills. Many tools, including Codex and Gemini CLI, read `~/.agents/skills/`. Claude Code reads `~/.claude/skills/`.
 
 ```bash
 git clone https://github.com/kavindu-mane/sri-lanka-pdpa-compliance.git
-mkdir -p ~/.claude/skills
-cp -r sri-lanka-pdpa-compliance/skills/sri-lanka-pdpa-compliance ~/.claude/skills/
+mkdir -p ~/.agents/skills
+cp -r sri-lanka-pdpa-compliance/skills/sri-lanka-pdpa-compliance ~/.agents/skills/
 ```
 
-Start a new Claude Code session afterwards.
+Start a new session in your tool afterwards.
 
 ### Update or remove
+
+Claude Code plugin:
 
 ```bash
 claude plugin marketplace update kavindu-mane
@@ -42,9 +62,16 @@ claude plugin update sri-lanka-pdpa-compliance@kavindu-mane
 claude plugin uninstall sri-lanka-pdpa-compliance@kavindu-mane
 ```
 
+Installed with `npx skills` (add `-g` if you installed for all projects):
+
+```bash
+npx skills update sri-lanka-pdpa-compliance
+npx skills remove sri-lanka-pdpa-compliance
+```
+
 ## Use
 
-Claude picks up the skill when your request involves personal data and Sri Lanka. You can also call it directly:
+Your tool should pick up the skill when a request involves personal data and Sri Lanka. In Claude Code you can also call the plugin directly:
 
 ```text
 /sri-lanka-pdpa-compliance:sri-lanka-pdpa-compliance audit this project
@@ -91,3 +118,7 @@ Everything is in `skills/sri-lanka-pdpa-compliance/`:
 ## Corrections
 
 If the law has changed or something is wrong, please open an issue with a link to the official source.
+
+## License
+
+[MIT](LICENSE)
