@@ -1,0 +1,20 @@
+name: Law update or correction
+description: The law has changed, or the skill describes it incorrectly
+body:
+  - type: markdown
+    attributes:
+      value: Please do not include personal data or client details.
+  - type: textarea
+    id: change
+    attributes:
+      label: What is wrong or has changed?
+      description: Include the section number and the file, if you know them.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: Link to the Act, gazette or Data Protection Authority page.
+    validations:
+      required: true

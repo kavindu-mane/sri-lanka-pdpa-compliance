@@ -115,9 +115,11 @@ Everything is in `skills/sri-lanka-pdpa-compliance/`:
 - `assets/`: templates for privacy notices, processor agreements, DPIAs, transfer assessments, breach notices and records
 - `scripts/`: the code scanner
 
-## Corrections
+## Contributing
 
-If the law has changed or something is wrong, please open an issue with a link to the official source.
+If the law has changed or something is wrong, please [open an issue](https://github.com/kavindu-mane/sri-lanka-pdpa-compliance/issues/new/choose) with a link to the official source. To make a change yourself, read [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems as described in [SECURITY.md](SECURITY.md).
+
+Releases follow [Semantic Versioning](https://semver.org/) and are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
