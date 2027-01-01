@@ -122,9 +122,12 @@ def scan(root):
         for n, line in enumerate(text.splitlines(), 1):
             if len(line) > 4000:
                 line = line[:4000]
-            for rid, _, _, exts, rx, hide in RULES:
-                if ext in exts and rx.search(line):
-                    hits[rid].append({"file": rel, "line": n, "text": "[hidden]" if hide else clean(line)})
+            matched = [r[0] for r in RULES if ext in r[3] and r[4].search(line)]
+            if matched:
+                # Hide the line under every rule if any sensitive pattern matches, whatever the file type.
+                shown = "[hidden]" if any(r[5] and r[4].search(line) for r in RULES) else clean(line)
+                for rid in matched:
+                    hits[rid].append({"file": rel, "line": n, "text": shown})
     return hits, present, count, skipped
 
 

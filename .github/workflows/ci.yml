@@ -1,0 +1,69 @@
+name: CI
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check pull request title
+        if: github.event_name == 'pull_request'
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          pattern='^(feat|fix|docs|chore|ci|test|refactor|perf|build|style|revert)(\([a-z0-9-]+\))?!?: .+'
+          [[ "$TITLE" =~ $pattern ]] || {
+            echo "::error::Title must look like 'fix: correct breach deadline'. See CONTRIBUTING.md"
+            exit 1
+          }
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Test scanner
+        run: python3 -m unittest discover tests
+      - name: Validate plugin
+        run: npx -y @anthropic-ai/claude-code@2.1.358 plugin validate .
+      - name: Check changelog has the current version
+        run: |
+          version=$(jq -r .version .claude-plugin/plugin.json)
+          grep -qF "## [$version] - " CHANGELOG.md || {
+            echo "::error::CHANGELOG.md has no section for version $version"
+            exit 1
+          }
+
+  release:
+    needs: check
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency: release
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Publish release if the version is new
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .version .claude-plugin/plugin.json)
+          tag="sri-lanka-pdpa-compliance--v$version"
+          if gh release list --limit 1000 --json tagName --jq '.[].tagName' | grep -qxF "$tag"; then
+            echo "$tag is already released"
+            exit 0
+          fi
+          awk -v head="## [$version] - " '
+            index($0, head) == 1 { on = 1; next }
+            on && (/^## / || /^\[[^]]+\]: /) { exit }
+            on { print }
+          ' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          gh release create "$tag" --target "$GITHUB_SHA" --title "v$version" --notes-file "$RUNNER_TEMP/notes.md"

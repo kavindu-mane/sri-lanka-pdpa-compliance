@@ -4,6 +4,16 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [1.0.1] - 2027-01-01
+
+### Security
+
+- The scanner could print a secret when its line also matched another rule, such as a tracker. Lines containing a sensitive match are now hidden under every rule. If you shared output from 1.0.0, check it for secrets and rotate any you find.
+
+### Added
+
+- Scanner tests, automated pull request checks and automated releases.
+
 ## [1.0.0] - 2027-01-01
 
 Law position checked on 1 January 2027.
@@ -15,5 +25,6 @@ Law position checked on 1 January 2027.
 - Read-only code scanner.
 - Claude Code plugin packaging, and install steps for other AI coding tools.
 
-[Unreleased]: https://github.com/kavindu-mane/sri-lanka-pdpa-compliance/compare/sri-lanka-pdpa-compliance--v1.0.0...HEAD
+[Unreleased]: https://github.com/kavindu-mane/sri-lanka-pdpa-compliance/compare/sri-lanka-pdpa-compliance--v1.0.1...HEAD
+[1.0.1]: https://github.com/kavindu-mane/sri-lanka-pdpa-compliance/releases/tag/sri-lanka-pdpa-compliance--v1.0.1
 [1.0.0]: https://github.com/kavindu-mane/sri-lanka-pdpa-compliance/releases/tag/sri-lanka-pdpa-compliance--v1.0.0
