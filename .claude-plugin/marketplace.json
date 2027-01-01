@@ -1,0 +1,12 @@
+{
+  "name": "kavindu-mane",
+  "description": "Claude Code plugins by Kavindu Manahara",
+  "owner": { "name": "Kavindu Manahara" },
+  "plugins": [
+    {
+      "name": "sri-lanka-pdpa-compliance",
+      "source": "./",
+      "description": "Sri Lanka PDPA compliance: audits, fixes, privacy notices, vendor transfers and breach response."
+    }
+  ]
+}
